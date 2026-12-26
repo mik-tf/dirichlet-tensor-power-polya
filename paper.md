@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 35P20, 47A75, 06F25 (secondary).
 
-*Version 1.0, 2026-12-26. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-26. DOI: [10.5281/zenodo.25662464](https://doi.org/10.5281/zenodo.25662464). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -603,7 +603,7 @@ For the square the constant $c_1$ was fitted on a grid of energies up to $4000$,
 
 # Code and data {#sec.code}
 
-This archive contains the Lean project in `lean/`, the scripts in `code/`, their outputs in `results/`, the figures in `figures/`, and an introduction for non-specialists in `intro/`. The scripts need Python 3 with NumPy, SciPy, mpmath and Matplotlib. `make check` runs all checks, `make figures` redraws the figures, and `make lean` builds the Lean project. The code and data are archived at https://github.com/mik-tf/dirichlet-tensor-power-polya; the archived DOI is added in version 1.0.1.
+This archive contains the Lean project in `lean/`, the scripts in `code/`, their outputs in `results/`, the figures in `figures/`, and an introduction for non-specialists in `intro/`. The scripts need Python 3 with NumPy, SciPy, mpmath and Matplotlib. `make check` runs all checks, `make figures` redraws the figures, and `make lean` builds the Lean project. The code and data are archived at https://github.com/mik-tf/dirichlet-tensor-power-polya (DOI: 10.5281/zenodo.25662464).
 
 # Use of AI {#sec.ai .unnumbered}
 

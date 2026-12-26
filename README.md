@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-26. (DOI to be added)
+Version 1.0.1, 2026-12-26. (DOI: [10.5281/zenodo.25662464](https://doi.org/10.5281/zenodo.25662464))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25662464.svg)](https://doi.org/10.5281/zenodo.25662464)
 
 Pólya conjectured that the number of Dirichlet eigenvalues of a bounded domain up to an energy never exceeds the Weyl term. The paper proves this for all sufficiently high Cartesian powers of every bounded smooth domain of dimension at least two, whether or not the domain itself is known to satisfy it.
 
@@ -41,7 +43,7 @@ The Lean project builds without `sorry` and without custom axioms. It checks the
 
 ## Cite as
 
-Michaël Perreault, *Unconditional Dirichlet Tensor-Power Pólya Inequalities and the Asymptotic Spectrum of Spectral Measures*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Unconditional Dirichlet Tensor-Power Pólya Inequalities and the Asymptotic Spectrum of Spectral Measures*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

@@ -25,7 +25,7 @@ header_title: "Can many copies repair a shape?"
 
 **Keywords.** Pólya's conjecture; vibrating drums; counting eigenvalues; Weyl's law; product shapes.
 
-*Version 1.0, 2026-12-26. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-26. DOI: [10.5281/zenodo.25662464](https://doi.org/10.5281/zenodo.25662464). This text is licensed under CC BY 4.0.*
 
 # Counting the tones of a drum {#sec.drum}
 
