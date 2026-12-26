@@ -1,0 +1,32 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: Unconditional Dirichlet Tensor-Power Polya Inequalities and the Asymptotic Spectrum of Spectral Measures
+Date: 2026-12-26
+Status: PASS
+
+1. Theorem 1 (Asymptotic spectrum, M_poly):
+   - Boundary Lambda = 0 (atom at 0): phi_t(mu) = int_{[0,inf)} e^{-t lambda} d mu(lambda) and monotonicity int_0^inf t e^{-t Lambda} mu([0, Lambda]) d Lambda hold verbatim with an atom at 0.
+   - Boundary t = 0: excluded explicitly by nu_1 >= M delta_M giving phi(nu_1) >= M for all M > 0, contradicting finiteness.
+   - Boundary t = inf: mu((0, eps]) -> 0 by continuity from above since mu([0, 1]) < inf; phi_inf(mu) = mu({0}) verified.
+   - Tail bound (9): exponent p >= 1 allowed by replacing p with max(ceil(p), 1) since 1 + Lambda >= 1.
+
+2. Lemma lem:heatriesz, Propositions prop:quarter and prop:half:
+   - Boundary a = 0 and a = 1/2: heat inequality t e^{at} <= t e^{t/2} < 2 sinh(t/2) e^{t/2} = e^t - 1 holds strictly for all t > 0.
+   - Boundary M = 0 in Riesz identity: holds on [0, 1-a] for all 0 <= a < 1.
+   - Boundary n = 2 in Proposition prop:quarter: (n-1)/2 = 1/2 = n/4 holds with equality.
+   - Boundary n = 1 in Proposition prop:half: s = 1/2 gives s(s-1) = -1/4 < 3/2 = Lambda, pairing holds.
+
+3. Hypothesis (H), Theorem thm:main, Corollaries cor:smooth and cor:factor:
+   - Nonempty domain assumption: stated explicitly in (H), Corollary cor:smooth, Corollary cor:factor, Section 1, and Lemma lem:coherent so |Omega| > 0 and I(Omega) > 0 hold.
+   - Sign of remainder constant C >= 0: stated explicitly in (H) (and forced by tau -> 0^+).
+   - Boundary Lambda = 0: both N(Omega^n; 0) = 0 and W(Omega^n; 0) = 0 vanish identically.
+   - Regime seam Lambda = A n^3: Regime A (0 < Lambda <= A n^3) and Regime B (Lambda >= A n^3) overlap at the exact boundary.
+   - Thresholds in (29): n_0 >= max{2, 1/(c_1 c_d), 2(d + C'')/A, 1 + C'/(c_2 kappa_a kappa_b)} are finite and positive for every valid domain.
+
+4. Regime A and Regime B lemmas:
+   - Lemma lem:half (d = 2, D = (n-1)d >= 2): log-convexity bound 1/(D+2) + 1/(3D) <= 1/2 holds at D = 2 (5/12 <= 1/2) and all D >= 2.
+   - Lemma lem:step (k >= 1, d >= 2): (k+1)d + 2 <= 3kd <= (d+4)kd holds at k = 1, d = 2 (8 <= 6*2 = 12) and all k >= 1, d >= 2; Gautschi inequality applies for all x = gamma + (d+1)/2 > 0.
+   - Lemma lem:coherent and product cutoffs (m = n - 1 - k):
+     - Boundary m = 0 (k = n - 1, including the sole term when n = 2): eq. (25) reduces to (Lambda - (n-1)d)_+^{(nd-1)/2} >= (1/2) (Lambda - (n-1)d - C'' n^2)_+^{(nd-1)/2}, valid trivially.
+     - Dimension symbol D in Lemma lem:coherent avoids clashing with factor count m = n - 1 - k.
+     - Uniformity in n: kappa_a = 1/2 and kappa_b = exp(-d(d+C'')/A) > 0 are independent of n, k, Lambda for n >= 2(d+C'')/A.
+   - Lean 4 TensorData hypothesis matching: a1, a2, a3, unit, slice, markov match Section 5 verbatim; 0 sorry, standard axioms only.

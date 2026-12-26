@@ -1,0 +1,15 @@
+[ok] counting formula agrees with direct convolution (n=1..5): 0 mismatches
+[ok] mu_1/4 satisfies sharp Polya at every jump, n=2..60, M<n+400: largest ratio 0.999998 at n=2, M=401
+[ok] mu_1/4 fails at n=1: ratio 4/3 at L=3/4
+[ok] mu_1/2 fails sharp Polya at M=n^2+n, n=1..120: 0 exceptions
+     n= 1: largest ratio 2.000000 at M=1
+     n= 2: largest ratio 2.000000 at M=2
+     n= 5: largest ratio 1.370857 at M=6
+     n=10: largest ratio 1.164095 at M=21
+     n=20: largest ratio 1.078147 at M=76
+[ok] the simpler witness M=n fails at n=6: 720 < 729
+[ok] Riesz identity exact on 2 x 2399 rational points
+[ok] R_1 deficit strict for a=1/4, nonnegative for a=1/2: 59 equality points for a=1/2, all integers
+[ok] heat inequality strict, a=1/4, t in [1e-6, 1e3]: 1 - max = 2.5e-7
+[ok] heat inequality strict, a=1/2, t in [1e-6, 1e3]: 1 - max = 4.167e-14
+check_measures.py: 9/9 checks passed

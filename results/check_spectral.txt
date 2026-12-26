@@ -1,0 +1,11 @@
+[ok] Step 1: a positive c_1 fits the square on (0,4000]: grid c_1 = 1.0000
+[ok] Step 2: Beta-Jensen bound, 8 orders x 500 energies: largest ratio 0.98870
+[ok] slicing identity for N(Omega x Omega)
+[ok] coherent-state lower bound on the square and its product: 4720 cases, largest ratio 0.9715
+[ok] d=2: R_1/2 <= sqrt(2e/pi) R_1/2^cl, D=2: largest ratio 0.9764
+[ok] d=2: R_1/2 <= sqrt(2e/pi) R_1/2^cl, D=4: largest ratio 0.8649
+[ok] synthetic spectrum fails at n=1: ratio 1.2500 at Lambda=2.40
+[ok] synthetic spectrum has a strict R_1 bound: largest R_1 ratio 0.9709
+[ok] synthetic spectrum holds at n=2 (Lambda <= 800): largest ratio 0.9429
+[ok] synthetic spectrum holds at n=3 (Lambda <= 120): largest ratio 0.7394
+check_spectral.py: 10/10 checks passed

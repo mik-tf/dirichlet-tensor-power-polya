@@ -1,0 +1,9 @@
+[ok] Gamma telescoping, exact rational arithmetic, d=2..8, n<=25: 2100 cases, error exactly 0
+[ok] Gamma telescoping, 50-digit floats up to n=200: max relative error 1.87e-49
+[ok] Markov factor increases and stays below e: e - max = 2.718e-7 at D=1e7
+[ok] R_1 to N transfer loses exactly (1+2/D)^{D/2}: max relative error 5.35e-51
+[ok] d=2 factor increases to, and stays below, sqrt(2e/pi) < 1.316: q(2)=1.1932427, q(1e7)=1.3154892, limit=1.315489247
+[ok] tangent bound sqrt(1-x)_+ <= (alpha-x)_+/(2 sqrt(alpha-1))
+[ok] Gautschi step: min normalised value 1.0036065
+[ok] deficit sum >= c_d min(n, n^{3/2} Lambda^{-1/2}), c_d = 1/(4 sqrt 12): grid minimum 0.21086 against 0.072169
+check_constants.py: 8/8 checks passed

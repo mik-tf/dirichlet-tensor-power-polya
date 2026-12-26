@@ -1,0 +1,47 @@
+b3074e5c39db5a8252bf6882c9e36753086d6c567c581296ad1ae8afcf87e945  lakefile.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+23e7946384a5f1ebc53e737985e7afff384c095515885f4e13bb6ddecdf0a29b  TensorPolya.lean
+8ba1143e49c973de647b67d031fe025f30a8f9a495e791bd5cb1951bb0260cbe  TensorPolya/Axioms.lean
+e9643159b0ce379ceccb29d47aa024a729d1bb20455d0b8ec336a0f74a9340b7  TensorPolya/Classification.lean
+8c18a0e39f9c136dbfa77bc68a40247016f7f5efaf2c657a1c41291914f8b8d3  TensorPolya/Counterexamples.lean
+52f338fa21f7d05c2291af836581bb0833af2cb60ffbb5f95ce952754e9f92ed  TensorPolya/Lifting.lean
+d5cd80693740b0ff0f61bff18fbc56456ec34525ef7b0281dc64532aa869e9b9  TensorPolya/Markov.lean
+ac66705e5c2f9402440c5ef331bf3b827ec0c4cc72d8cf1bcfb772f81c3424f6  TensorPolya/Telescoping.lean
+⚠ [18250/18264] Built TensorPolya.Markov (6.5s)
+warning: TensorPolya/Markov.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18264] Ran TensorPolya.Markov:irArts
+warning: TensorPolya/Markov.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18264] Built TensorPolya.Classification (6.7s)
+warning: TensorPolya/Classification.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18264] Ran TensorPolya.Classification:irArts
+warning: TensorPolya/Classification.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18264] Built TensorPolya.Telescoping (6.9s)
+warning: TensorPolya/Telescoping.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18264] Ran TensorPolya.Telescoping:irArts
+warning: TensorPolya/Telescoping.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18264] Built TensorPolya.Counterexamples (9.6s)
+warning: TensorPolya/Counterexamples.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18264] Ran TensorPolya.Counterexamples:irArts
+warning: TensorPolya/Counterexamples.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18258/18264] Built TensorPolya.Lifting (10s)
+ℹ [18260/18264] Built TensorPolya.Axioms (5.0s)
+info: TensorPolya/Axioms.lean:9:0: 'TensorPolya.additive_monotone_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:10:0: 'TensorPolya.character_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:11:0: 'TensorPolya.add_pow_le_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:12:0: 'TensorPolya.quarter_polya' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:13:0: 'TensorPolya.quarter_polya_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:14:0: 'TensorPolya.quarter_fails_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:15:0: 'TensorPolya.half_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:16:0: 'TensorPolya.half_fails_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:17:0: 'TensorPolya.heat_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:18:0: 'TensorPolya.riesz_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:19:0: 'TensorPolya.riesz_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:20:0: 'TensorPolya.markov_constant_lt_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:21:0: 'TensorPolya.markov_factor_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:22:0: 'TensorPolya.telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:23:0: 'TensorPolya.laptev_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:24:0: 'TensorPolya.regime_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TensorPolya/Axioms.lean:25:0: 'TensorPolya.tensor_power_polya' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18262/18264] Built TensorPolya (5.6s)
+Build completed successfully (18264 jobs).
+lake build exit 0

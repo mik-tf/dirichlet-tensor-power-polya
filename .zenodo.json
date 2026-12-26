@@ -1,0 +1,32 @@
+{
+  "title": "Unconditional Dirichlet Tensor-Power Pólya Inequalities and the Asymptotic Spectrum of Spectral Measures",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/dirichlet-tensor-power-polya",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Let Omega in R^d, d &gt;= 2, be a bounded Lipschitz open set whose Dirichlet counting function exceeds the Weyl term by at most C tau^((d-1)/2) for all tau &gt;= 0. We prove that there is an n_0(Omega) such that, for every n &gt;= n_0, the Cartesian power Omega^n in R^(nd) satisfies the Dirichlet Polya inequality at every energy. The hypothesis is a theorem of Seeley, Ivrii and Pham The Lai for bounded smooth domains, so for these the result is unconditional; it covers for instance every ellipsoid in R^3. By Laptev's product argument, Omega^n x U then satisfies the inequality for every bounded open set U. The proof combines the first-order Riesz mean deficit of Melas and of Frank and Larson, propagated through the factors, with a coherent-state lower bound that is uniform in the number of factors. The integer n_0 is obtained by an existence argument and is not computed. In a first part we determine the asymptotic spectrum, in the sense of Strassen, of the semiring of positive measures of polynomial growth on [0, infinity) with the counting order: it consists of the heat traces and the mass at zero. Two explicit measures show that, in this semiring, strict heat trace inequalities do not decide the Polya inequality, neither for one factor nor for any power. The algebraic parts of the argument are formalised in Lean 4, with the analytic inputs as hypotheses.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Polya conjecture",
+    "Dirichlet Laplacian",
+    "Weyl law",
+    "Riesz means",
+    "product domains",
+    "asymptotic spectrum",
+    "preordered semirings"
+  ],
+  "language": "eng"
+}
